@@ -1,0 +1,7 @@
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+e2cnn==0.2.3
+opencv-python==4.10.0.84
+numpy==1.26.4
+scipy==1.12.0
+tqdm==4.67.1
